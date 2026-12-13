@@ -1,0 +1,4 @@
+build/
+.DS_Store
+vendor/arm64/
+vendor/x86_64/
